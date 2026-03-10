@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Translate | AI-Powered Seamless Translation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <header>
+            <div class="logo">
+                <span class="aura-icon">✨</span>
+                <h1>Aura Translate</h1>
+            </div>
+            <p class="subtitle">Experience translation like never before</p>
+        </header>
+
+        <section id="chat-box" class="chat-viewport">
+            <!-- Initial AI Welcome -->
+            <div class="message-wrapper ai-wrapper">
+                <div class="message ai">
+                    <p>Welcome to Aura. How can I assist with your translations today?</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="controls">
+            <div class="lang-bar">
+                <div class="lang-group">
+                    <label for="voice-lang">My Voice</label>
+                    <div class="select-wrapper">
+                        <select id="voice-lang">
+                            <option value="en-US">English</option>
+                            <option value="ta-IN">Tamil (தமிழ்)</option>
+                            <option value="fr-FR">French</option>
+                            <option value="de-DE">German</option>
+                            <option value="it-IT">Italian</option>
+                            <option value="ja-JP">Japanese</option>
+                            <option value="hi-IN">Hindi (हिंदी)</option>
+                            <option value="es-ES">Spanish</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="lang-group">
+                    <label for="output-lang">Translate to</label>
+                    <div class="select-wrapper">
+                        <select id="output-lang">
+                            <option value="en">English</option>
+                            <option value="ta">Tamil (தமிழ்)</option>
+                            <option value="fr">French</option>
+                            <option value="de">German</option>
+                            <option value="it">Italian</option>
+                            <option value="ja">Japanese</option>
+                            <option value="zh-CN">Chinese (Simplified)</option>
+                            <option value="es">Spanish</option>
+                            <option value="hi">Hindi (हिंदी)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <button id="mic-btn" class="icon-btn" title="Voice Input">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                </button>
+                <input id="user-input" type="text" placeholder="Type or speak to translate..." autocomplete="off">
+                <button id="send-btn" class="send-btn">
+                    <span>Send</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13" />
+                        <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                </button>
+            </div>
+        </footer>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
