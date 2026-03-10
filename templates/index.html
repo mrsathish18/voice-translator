@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aura Translate | AI-Powered Seamless Translation</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='icon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -21,7 +22,7 @@
     <main class="glass-container">
         <header>
             <div class="logo">
-                <span class="aura-icon">✨</span>
+                <img src="{{ url_for('static', filename='icon.png') }}" alt="Aura Logo" class="app-logo">
                 <h1>Aura Translate</h1>
             </div>
             <p class="subtitle">Experience translation like never before</p>

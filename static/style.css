@@ -121,6 +121,13 @@ header {
     gap: 12px;
 }
 
+.app-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px var(--primary);
+}
+
 .aura-icon {
     font-size: 24px;
 }
